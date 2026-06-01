@@ -1,0 +1,38 @@
+/*
+color palette:
+	#B6FFFA, #98E4FF, #80B3FF, #687EFF
+*/
+/* shared css style for all pages */
+html {
+	margin-top: 2.5%;
+	margin-left: 5%;
+	margin-right: 5%;
+	margin-bottom: 2.5%;
+	background-color: #B6FFFA;
+}
+
+div {
+	border: 3px solid black;
+	border-radius: 15px;
+	margin: 10px 5px;
+	padding: 5px 10px;
+}
+
+.navBar {
+	position: sticky;
+	top: 0;
+	text-align: center;
+	background-color: #98E4FF;
+	padding: 10px;
+	border: 3px solid black;
+	border-radius: 15px;
+}
+
+/* css for home page */
+
+/* css for project pages */
+h1 {text-align: center;}
+h3 {text-align: left;}
+.intro {
+	text-align: center;
+}
